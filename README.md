@@ -2,7 +2,7 @@
 
 ## 📋 Project Overview
 
-This Android application demonstrates **all Intent flavors and communication types** as required for Assignment No 2.
+This Android application demonstrates **all Intent flavors and communication types**.
 
 **Package:** `com.assignment2`  
 **Language:** Java   
